@@ -1,1 +1,1 @@
-Welcome to the pandoc-templates wiki!
+[Editing Pandoc Themes](https://github.com/Wiki-Knights/pandoc-templates/wiki/Editing-Pandoc-Themes)
